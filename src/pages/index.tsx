@@ -1,5 +1,4 @@
 import Head from "next/head";
-import Image from "next/image";
 import { useState, useEffect, useMemo } from "react";
 
 import HeaderV4 from "components/header/header-v4";
@@ -13,6 +12,11 @@ import {
 import SponsorsV2 from "components/sponsors/sponsors-v2";
 import Schedule from "components/schedule/schedule";
 import NewHammerWars from "components/header/new-hammerwars";
+
+const title = "Hammer Wars 2023 | Purdue Hackers and Purdue CPU";
+const description =
+  "Explore the April 1, 2023 competitive programming contest at Purdue, hosted by Purdue Hackers and Purdue CPU. See the schedule, rules and event photos.";
+const canonical = "https://hammerwars.purduehackers.com/";
 
 export default function Home() {
   // Disable draggable feature on small screen
@@ -57,11 +61,24 @@ export default function Home() {
 
   return (
     <DraggableContext.Provider value={value}>
-      <NewHammerWars/>
-      <HeaderV4 />
-      <Schedule />
-      <AboutV3 />
-      <SponsorsV2 />
+      <Head>
+        <title>{title}</title>
+        <meta name="description" content={description} />
+        <link rel="canonical" href={canonical} />
+        <meta property="og:title" content={title} />
+        <meta property="og:description" content={description} />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content={canonical} />
+        <meta property="og:image" content={canonical + "about/poster.png"} />
+        <meta name="twitter:card" content="summary_large_image" />
+      </Head>
+      <main>
+        <NewHammerWars />
+        <HeaderV4 />
+        <Schedule />
+        <AboutV3 />
+        <SponsorsV2 />
+      </main>
       <Footer />
     </DraggableContext.Provider>
   );

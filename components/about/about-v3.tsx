@@ -44,9 +44,9 @@ const AboutV3 = () => {
           <div className="w-11/12 bg-white border-8 border-black sm:w-4/5 h-3/5">
             <div className="flex flex-col items-center h-full overflow-auto">
               <div className="text-4xl font-medium sm:text-7xl lg:text-9xl">
-                <h1 className="w-fit bg-gradient-to-r from-amber-400 to-amber-400 bg-no-repeat [background-position:0_100%] [background-size:100%_0.2em] mt-5">
+                <h2 className="w-fit bg-gradient-to-r from-amber-400 to-amber-400 bg-no-repeat [background-position:0_100%] [background-size:100%_0.2em] mt-5">
                   About
-                </h1>
+                </h2>
               </div>
               <div className="mt-4">{files[file as keyof typeof files]}</div>
             </div>

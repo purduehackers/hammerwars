@@ -1,15 +1,15 @@
 const Intro = () => {
   return (
     <div className="px-4 mb-10">
-      <h1 className="text-2xl font-medium text-center sm:text-3xl lg:text-4xl">
+      <h2 className="text-2xl font-medium text-center sm:text-3xl lg:text-4xl">
         What is Hammerwars?
-      </h1>
+      </h2>
       <div className="flex justify-center mt-4">
         <div className="lg:w-3/5">
           <p>
-            Hammer Wars is a competitive programming competition hosted by
+            Hammer Wars was a competitive programming contest hosted by
             Purdue Hackers and Purdue CPU and sponsored by AWS and Deloitte.
-            This year, Hammer Wars will be held on Saturday, April 1st @ 2 PM.
+            The 2023 contest took place on Saturday, April 1 at 2 PM.
           </p>
           <br />
           <p>
