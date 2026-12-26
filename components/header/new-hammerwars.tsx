@@ -1,5 +1,3 @@
-import Link from "next/link";
-import { useContext } from "react";
 import SectionWindow from "components/section-window";
 import Image from "next/image";
 
@@ -25,13 +23,17 @@ const NewHammerWars = () => {
           target="_blank"
           rel="noreferrer"
         >
-          More HammerWars contests
+          HammerWars 2025
         </a>
       </div>
       <p className="mt-5 md:px-9">
         <i>
-          It&rsquo;s 2024. That was a year ago. Just stop thinking in the past.
-          You have to get over this. Do it for me. Please, wake up, please...
+          Looking for the next contest? Check{" "}
+          <a href="https://purduecpu.com/" className="underline">Purdue CPU</a>.
+          For workshops and Hack Nights, see{" "}
+          <a href="https://events.purduehackers.com/" className="underline">
+            Purdue Hackers Events
+          </a>.
         </i>
       </p>
     </div>

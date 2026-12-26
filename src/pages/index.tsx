@@ -15,7 +15,7 @@ import NewHammerWars from "components/header/new-hammerwars";
 
 const title = "Hammer Wars 2023 | Purdue Hackers and Purdue CPU";
 const description =
-  "Explore the April 1, 2023 competitive programming contest at Purdue, hosted by Purdue Hackers and Purdue CPU. See the schedule, rules and event photos.";
+  "Explore the April 1, 2023 competitive programming contest at Purdue, hosted by Purdue Hackers and Purdue CPU. See the schedule, workshops and event photos.";
 const canonical = "https://hammerwars.purduehackers.com/";
 
 export default function Home() {

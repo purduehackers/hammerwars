@@ -55,7 +55,7 @@ const HeaderV4 = () => {
         <span className="text-3xl">×</span>{" "}
         <a
           className="underline text-violet-400"
-          href="https://purduecpu.github.io/"
+          href="https://purduecpu.com/"
           target="_blank"
           rel="noreferrer"
         >
