@@ -1,3 +1,5 @@
+import Link from "next/link";
+import { useContext } from "react";
 import SectionWindow from "components/section-window";
 import Image from "next/image";
 
@@ -11,10 +13,10 @@ const NewHammerWars = () => {
       </div>
 
       <div className="p-4 text-lg text-center sm:text-xl lg:text-2xl">
-        <h1 className="mt-6 mb-2 text-2xl font-bold text-left sm:text-3xl">
-          Hammer Wars 2023 archive
-        </h1>
-        <p className="mb-8 text-xl">A competitive programming contest from Purdue Hackers and Purdue CPU.</p>
+        <h2 className="mt-6 mb-2 text-2xl font-bold text-left sm:text-3xl">
+          This is the old site
+        </h2>
+        <h3 className="mb-8 text-xl">For the latest contest, go to:</h3>
         <a
           className="px-4 py-2 underline text-black font-bold text-3xl rounded
           cursor-pointer bg-amber-400 hover:bg-amber-200 transition duration-100
@@ -23,17 +25,13 @@ const NewHammerWars = () => {
           target="_blank"
           rel="noreferrer"
         >
-          HammerWars 2025
+          HammerWars 3
         </a>
       </div>
       <p className="mt-5 md:px-9">
         <i>
-          Looking for the next contest? Check{" "}
-          <a href="https://purduecpu.com/" className="underline">Purdue CPU</a>.
-          For workshops and Hack Nights, see{" "}
-          <a href="https://events.purduehackers.com/" className="underline">
-            Purdue Hackers Events
-          </a>.
+          It&rsquo;s 2024. That was a year ago. Just stop thinking in the past.
+          You have to get over this. Do it for me. Please, wake up, please...
         </i>
       </p>
     </div>
