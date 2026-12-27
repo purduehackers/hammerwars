@@ -6,9 +6,9 @@ const Schedule = () => {
     <div>
       <div className="flex justify-center">
         <div className="text-6xl font-medium sm:text-7xl lg:text-9xl">
-          <h1 className="bg-gradient-to-r from-sky-400 to-sky-400 bg-no-repeat [background-position:0_100%] [background-size:100%_0.2em] mt-5">
+          <h2 className="bg-gradient-to-r from-sky-400 to-sky-400 bg-no-repeat [background-position:0_100%] [background-size:100%_0.2em] mt-5">
             Schedule
-          </h1>
+          </h2>
         </div>
       </div>
       <div className="flex items-center justify-center mt-8">

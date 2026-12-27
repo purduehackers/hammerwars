@@ -18,14 +18,14 @@ const HeaderV4 = () => {
   const content = (
     <div className="flex flex-col items-center justify-center h-full p-4 font-mono">
       <div className="flex flex-col-reverse items-center justify-center sm:flex-row">
-        <div className="text-6xl font-medium sm:text-7xl lg:text-9xl">
-          <h1 className="bg-gradient-to-r from-green-400 to-green-400 bg-no-repeat [background-position:0_100%] [background-size:100%_0.2em]">
+        <h1 aria-label="Hammer Wars" className="text-6xl font-medium sm:text-7xl lg:text-9xl">
+          <span className="block bg-gradient-to-r from-green-400 to-green-400 bg-no-repeat [background-position:0_100%] [background-size:100%_0.2em]">
             Hammer
-          </h1>
-          <h1 className="bg-gradient-to-r from-green-400 to-green-400 bg-no-repeat [background-position:0_100%] [background-size:100%_0.2em]">
+          </span>
+          <span className="block bg-gradient-to-r from-green-400 to-green-400 bg-no-repeat [background-position:0_100%] [background-size:100%_0.2em]">
             Wars_
-          </h1>
-        </div>
+          </span>
+        </h1>
         <div className="relative w-20 h-20 sm:w-32 lg:w-44 xl:w-60 sm:h-32 lg:h-44 xl:h-60">
           <Image src={"/icon.svg"} alt="HammerWars Logo" fill />
         </div>
@@ -55,7 +55,7 @@ const HeaderV4 = () => {
         <span className="text-3xl">×</span>{" "}
         <a
           className="underline text-violet-400"
-          href="https://purduecpu.github.io/"
+          href="https://purduecpu.com/"
           target="_blank"
           rel="noreferrer"
         >

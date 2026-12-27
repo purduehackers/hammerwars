@@ -10,9 +10,9 @@ const Pic = () => {
 
   return (
     <div className="px-4 mb-10">
-      <h1 className="text-2xl font-medium text-center sm:text-3xl lg:text-4xl">
+      <h3 className="text-2xl font-medium text-center sm:text-3xl lg:text-4xl">
         Previous Hammerwars Pic
-      </h1>
+      </h3>
       <div className="grid grid-flow-row grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {picDirs.map((picDir) => (
           <div key={picDir}>
